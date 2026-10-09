@@ -10,6 +10,13 @@
  */
 export const tocData = [
     {
+        id: 'section-Hobby Projects',
+        label: 'Hobby Projects',
+        children: [
+            { id: 'mydle', label: 'mydle' }
+        ]
+    },
+    {
         id: 'section-aiw',
         label: 'AI Warehouse',
         children: [

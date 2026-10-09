@@ -4,6 +4,15 @@
 // albert-updates: https://discord.gg/aTun9jkFnB
 const projectData = [
     {
+        id: 0,
+        category: 'Hobby Projects',
+        projectName: 'mydle',
+        description: 'A daily check-in for all of your daily DLEs! vite, svelte, cloudflare workers & D1. October 2026 project.',
+        projectImages: [
+            { src: 'assets/images/projects/mydle/mydle.png' },
+        ]
+    },
+    {
         id: 2,
         category: 'aiw', 
         projectName: 'Systems',

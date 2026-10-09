@@ -45,6 +45,7 @@ function Projects() {
 
     // Category display names
     const categoryNames = {
+        'Hobby Projects': 'Hobby Projects',
         'aiw': 'AI Warehouse Projects',
         'Other Professional': 'Other Professional Projects',
         'Personal Projects': 'Personal Projects'
