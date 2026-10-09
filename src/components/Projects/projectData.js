@@ -7,7 +7,8 @@ const projectData = [
         id: 0,
         category: 'Hobby Projects',
         projectName: 'mydle',
-        description: 'A daily check-in for all of your daily DLEs! vite, svelte, cloudflare workers & D1. October 2026 project.',
+        projectUrl: 'https://mydle.space',
+        description: 'A daily check-in for all of your daily DLEs! vite, svelte, cloudflare workers & D1. October 2026 project.<br /><a href="https://mydle.space" target="_blank" rel="noopener noreferrer">mydle.space</a>',
         projectImages: [
             { src: 'assets/images/projects/mydle/mydle.png' },
         ]

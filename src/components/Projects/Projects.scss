@@ -91,6 +91,16 @@
   order: 0;
 }
 
+.project-title-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+
+  &:hover {
+    opacity: 0.85;
+  }
+}
+
 .project-description {
   font-size: 0.95rem;
   color: #d1d5db;

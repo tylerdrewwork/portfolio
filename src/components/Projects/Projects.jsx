@@ -64,7 +64,15 @@ function Projects() {
                         const projectSlug = project.projectName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
                         return (
                             <article key={`${project.id}-${project.projectName}`} className="project-item" id={projectSlug}>
-                                <h3 className="project-title">{project.projectName}</h3>
+                                <h3 className="project-title">
+                                    {project.projectUrl ? (
+                                        <a href={project.projectUrl} target="_blank" rel="noopener noreferrer" className="project-title-link">
+                                            {project.projectName}
+                                        </a>
+                                    ) : (
+                                        project.projectName
+                                    )}
+                                </h3>
                                 {project.projectImages && project.projectImages.length > 0 && (
                                     <ProjectImageGallery
                                         images={project.projectImages}

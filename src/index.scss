@@ -21,6 +21,14 @@ b {
   font-weight: 800;
 }
 
+a {
+  color: #7eb6ff;
+
+  &:hover {
+    color: #a8d0ff;
+  }
+}
+
 .app {
   min-height: 100vh;
   max-width: 100%;
