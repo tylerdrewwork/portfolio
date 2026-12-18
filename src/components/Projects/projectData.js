@@ -94,7 +94,7 @@ const projectData = [
     {
         id: 7,
         category: 'Personal Projects',
-        projectName: 'Skystunt Ultimate',
+        projectName: 'Ski Stunt Ultimate',
         description: 'My ultimate passion project based on an old game from the early 2000s. After being inspired by the game, I reached out to the original creator and UBC Professor Michiel van de Panne, who graciously gave me permission to build a modern version of the game based on the screenshots and videos I sent him. Articulated ragdoll physics, PID controllers, level design. Built in Unity C#.',
         projectImages: [
             { src: 'assets/images/projects/skistunt1.png', caption: 'Skiing down a slope' },

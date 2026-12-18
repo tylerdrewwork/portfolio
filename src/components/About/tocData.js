@@ -39,7 +39,7 @@ export const tocData = [
         id: 'section-Personal Projects',
         label: 'Personal Projects',
         children: [
-            { id: 'skystunt-ultimate', label: 'Skystunt Ultimate' },
+            { id: 'ski-stunt-ultimate', label: 'Ski Stunt Ultimate' },
             { id: 'backflip-master-2020', label: 'Backflip Master (2020)' },
             { id: 'pbab-physics-based-arena-brawler-2018', label: 'PBAB - Physics Based Arena Brawler (2018)' },
             { id: 'game-jams', label: 'Game Jams' }
