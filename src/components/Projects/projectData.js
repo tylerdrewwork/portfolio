@@ -4,16 +4,6 @@
 // albert-updates: https://discord.gg/aTun9jkFnB
 const projectData = [
     {
-        id: 0,
-        category: 'Hobby Projects',
-        projectName: 'mydle',
-        projectUrl: 'https://mydle.space',
-        description: 'A daily check-in for all of your daily DLEs! vite, svelte, cloudflare workers & D1. October 2026 project.<br /><a href="https://mydle.space" target="_blank" rel="noopener noreferrer">mydle.space</a>',
-        projectImages: [
-            { src: 'assets/images/projects/mydle/mydle.png' },
-        ]
-    },
-    {
         id: 2,
         category: 'aiw', 
         projectName: 'Systems',
@@ -92,9 +82,19 @@ const projectData = [
         projectImages: []
     },
     {
+        id: 0,
+        category: 'Hobby Projects',
+        projectName: 'mydle',
+        projectUrl: 'https://mydle.space',
+        description: 'A daily check-in for all of your daily DLEs! vite, svelte, cloudflare workers & D1. October 2026 project.<br /><a href="https://mydle.space" target="_blank" rel="noopener noreferrer">mydle.space</a>',
+        projectImages: [
+            { src: 'assets/images/projects/mydle/mydle.png' },
+        ]
+    },
+    {
         id: 7,
         category: 'Personal Projects',
-        projectName: 'Ski Stunt Simulator (in development)',
+        projectName: 'Skystunt Ultimate',
         description: 'My ultimate passion project based on an old game from the early 2000s. After being inspired by the game, I reached out to the original creator and UBC Professor Michiel van de Panne, who graciously gave me permission to build a modern version of the game based on the screenshots and videos I sent him. Articulated ragdoll physics, PID controllers, level design. Built in Unity C#.',
         projectImages: [
             { src: 'assets/images/projects/skistunt1.png', caption: 'Skiing down a slope' },

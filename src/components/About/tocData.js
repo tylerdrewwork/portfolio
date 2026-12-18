@@ -10,13 +10,6 @@
  */
 export const tocData = [
     {
-        id: 'section-Hobby Projects',
-        label: 'Hobby Projects',
-        children: [
-            { id: 'mydle', label: 'mydle' }
-        ]
-    },
-    {
         id: 'section-aiw',
         label: 'AI Warehouse',
         children: [
@@ -36,10 +29,17 @@ export const tocData = [
         ]
     },
     {
+        id: 'section-Hobby Projects',
+        label: 'Hobby Projects',
+        children: [
+            { id: 'mydle', label: 'mydle' }
+        ]
+    },
+    {
         id: 'section-Personal Projects',
         label: 'Personal Projects',
         children: [
-            { id: 'ski-stunt-simulator-in-development', label: 'Ski Stunt Simulator (in development)' },
+            { id: 'skystunt-ultimate', label: 'Skystunt Ultimate' },
             { id: 'backflip-master-2020', label: 'Backflip Master (2020)' },
             { id: 'pbab-physics-based-arena-brawler-2018', label: 'PBAB - Physics Based Arena Brawler (2018)' },
             { id: 'game-jams', label: 'Game Jams' }
